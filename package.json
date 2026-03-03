@@ -1,0 +1,31 @@
+{
+  "dependencies": {
+    "frappe-charts": "^1.6.2",
+    "gulp-cssnano": "^2.1.3",
+    "gulp-terser": "^2.1.0"
+  },
+  "name": "html",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "start": "gulp",
+    "build": "gulp build",
+    "scss": "gulp scss",
+    "js": "gulp js",
+    "serve": "gulp serve",
+    "watch": "gulp watch"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "devDependencies": {
+    "browser-sync": "^3.0.4",
+    "cssnano": "^7.1.2",
+    "gulp": "^5.0.1",
+    "gulp-cli": "^3.1.0",
+    "gulp-postcss": "^10.0.0",
+    "gulp-sass": "^6.0.1",
+    "sass": "^1.97.3"
+  }
+}

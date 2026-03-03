@@ -1,0 +1,243 @@
+/* COLORS */
+/* variables for responsive breakpoints */
+$break-phone: 321px;
+$break-small: 481px;
+$break-small-inbetween: 550px;
+$break-tablet: 601px;
+$break-medium: 768px;
+$break-large: 961px;
+$break-ipad: 1025px;
+$break-xlarge: 1200px;
+
+$black: #000000;
+$grey-dark: #333733;
+$grey-light: #f4f4f4;
+$footer-grey: #DBDAD3;
+$green: #9bbe3c;
+//$blue-links: #3e7a96;
+$blue-links: #3F7497;
+$blue: rgb(62, 122, 150);
+$blue-hover: lighten($blue, 10%);
+$headings: #666;
+$grey-headings: #424841;
+$grey-background: #EEE;
+$grey-border: #c9c9c9;
+$grey-border-lighter: #d1d1d1;
+$grey-border-lightest: #e5e5e5;
+$grey-text: #414841;
+$grey-admin: #f4f4f4;
+$grey-admin-icon: #787878;
+$white: #ffffff;
+$card-gray: #414841;
+
+//Modular Flex Order
+$flex-order: 0 1 2 3 4 5;
+
+//@todo there's a ton of colors spread through the files that need to be put here. Remember that you can also take a base color and use the lighten and darken functions to set derivative colors.
+
+/* FONTS */
+$serif: 'Merriweather', Georgia, Times, 'Times New Roman', serif;
+$sans-serif: 'Open Sans', Helevtica, Arial, sans-serif;
+$font-awesome: 'FontAwesome';
+$shadow: 1px 2px 5px rgba(0, 0, 0, 0.25);
+/* DECORATIONS */
+$radius-all: 5px;
+$radius-top: 5px 5px 0 0;
+$radius-bottom: 0 0 5px 5px;
+$drop-shadow: 0px 3px 4px 3px rgba(0, 0, 0, 0.08);
+$drop-shadow-dark: 0px 4px 10px 4px rgba(0, 0, 0, 0.25);
+/* LAYOUT AND SPACING */
+$bootstrap-gutter: .9375rem;
+$bootstrap-gutter-and-half: $bootstrap-gutter*1.5;
+$bootstrap-gutter-double: 1.875rem;
+$bootstrap-gutter-triple: 2.8125rem;
+
+/* ANIMATIONS */
+$transition-background: background .4s ease-out;
+$transition-color: color .4s ease-out;
+$transition-opacity: opacity .4s ease-out;
+$transition-all: all .4s ease-out;
+
+//@todo new component file, loaded as the last file in styles.scss
+/* MISC HELPER CLASSES */
+.uppercase {
+  text-transform: uppercase;
+}
+
+.font-size-large {
+  font-size: 1.2em;
+}
+
+.font-size-small {
+  font-size: .875em;
+}
+
+.text-center {
+  text-align: center;
+}
+
+.full-width {
+  width: 100%;
+}
+//hides external link icons when they are right next to font awesome icons
+.fa + .ext {
+  display: none;
+}
+//@todo This seems like a really cumbersome style you could replace with 2-4 lines of flexbox css.
+.horizontal-links {
+  a {
+    box-sizing: border-box;
+    display: block;
+    margin-bottom: 1em;
+    width: 100%;
+    @media screen and (min-width: $break-phone) {
+      float: left;
+      padding: 0 .25em;
+      width: 50%;
+      &:nth-child(odd) {
+        clear: left;
+      }
+    }
+    @media screen and (min-width: $break-small) {
+      width: 33.333%;
+      &:nth-child(odd) {
+        clear: none;
+      }
+      &:nth-child(3n+1) {
+        clear: left;
+      }
+    }
+    @media screen and (min-width: $break-medium) {
+      border-right: 1px solid $grey-text;
+      display: inline-block;
+      float: none;
+      line-height: 1.1;
+      margin-bottom: 0;
+      margin-right: 10px;
+      padding: 0 15px 0 0;
+      width: auto;
+      &:nth-child(3n+1) {
+        clear: none;
+      }
+    }
+    &:last-child {
+      border-right: none;
+      margin-right: 0;
+      padding-right: 0;
+    }
+  }
+}
+
+%img-circle {
+  border-radius: 50%
+}
+
+.reverse-out {
+  a {
+    color: #FFF;
+  }
+  .horizontal-links {
+    a {
+      border-color: #FFF;
+    }
+  }
+  .contextual-links a {
+    color: #004fba !important;
+  }
+}
+
+.padding-top-1 {
+  padding-top: .9375rem;
+}
+
+.padding-top-2 {
+  padding-top: 1.9375rem;
+}
+
+.padding-top-3 {
+  padding-top: 2.8125rem;
+}
+.padding-bottom-1 {
+  padding-bottom: .9375rem;
+}
+
+.margin-top-0 {
+  margin-top: 0;
+}
+
+.margin-top-1 {
+  margin-top: .9375rem;
+}
+
+.margin-top-2 {
+  margin-top: 1.9375rem;
+}
+
+.margin-top-3 {
+  margin-top: 2.8125rem;
+}
+
+.margin-top-negative {
+  margin-top: -1rem;
+}
+
+.margin-bottom-0 {
+  margin-bottom: 0 !important;
+}
+
+.margin-bottom-1 {
+  margin-bottom: .9375rem;
+}
+
+.margin-bottom-2 {
+  margin-bottom: 1.9375rem;
+}
+
+.margin-bottom-3 {
+  margin-bottom: 2.8125rem;
+}
+
+.margin-top-h2-offset {
+  margin-top: 2.7rem;
+}
+
+.right {
+  float: right;
+  margin: 0 0 1.5rem 1.5rem;
+}
+
+.left {
+  float: left;
+  margin: 0 2rem 1.5rem 0;
+}
+
+.divider {
+  border-top: 1px solid $grey-border-lighter;
+  height: 2px;
+  margin: $bootstrap-gutter-double 0;
+  width: 100%;
+}
+
+.image-full {
+  img {
+    height: auto;
+    max-width: auto;
+    width: 100%;
+  }
+}
+
+.clear-both {
+  clear: both;
+}
+
+.rows-margin-bottom {
+  .row {
+    margin-bottom: $bootstrap-gutter-double;
+  }
+}
+.green-out {
+  color:$green;
+}
+.green-out--background {
+  background-color: $green;
+}
